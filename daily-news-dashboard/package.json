@@ -1,0 +1,15 @@
+{
+  "name": "daily-news-dashboard",
+  "version": "1.0.0",
+  "description": "每日热点新闻概括分析 - 自动从新闻 API 获取每日热点新闻",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["news", "dashboard", "daily"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
